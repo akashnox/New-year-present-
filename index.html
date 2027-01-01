@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b22">
+<title>For You ✨ | Happy New Year 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#ffe2a0;--pink:#ff8db9;--lav:#c9a6ff;--ink:#090b22;--white:#fff7ed;--muted:#d4cce5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--white);font-family:"DM Sans",sans-serif;background:var(--ink);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(ellipse at 15% 18%,#5b2c83 0,transparent 34%),radial-gradient(ellipse at 85% 24%,#163d69 0,transparent 34%),radial-gradient(ellipse at 55% 82%,#57204e 0,transparent 36%),linear-gradient(145deg,#090b22,#170b2b 48%,#08152b);background-size:140% 140%;animation:sky 18s ease-in-out infinite alternate}
+body:after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:.5;background-image:radial-gradient(2px 2px at 20px 30px,#fff 98%,transparent),radial-gradient(1.5px 1.5px at 80px 120px,#ffe7ad 98%,transparent),radial-gradient(2px 2px at 160px 70px,#d7c0ff 98%,transparent),radial-gradient(1px 1px at 220px 180px,#fff 98%,transparent);background-size:260px 230px;animation:stars 35s linear infinite}
+@keyframes sky{to{background-position:100% 80%}}@keyframes stars{to{transform:translateY(-80px)}}
+button{font:inherit}.screen{min-height:100svh;padding:72px 20px 54px;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;position:relative;isolation:isolate}
+.screen:before{content:"";position:absolute;width:min(90vw,520px);height:min(90vw,520px);border-radius:50%;background:radial-gradient(circle,#9d65d51b,transparent 68%);z-index:-1;pointer-events:none}
+.kicker{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.script{font-family:"Great Vibes",cursive;color:var(--gold);font-weight:400}
+h1,h2{font-family:"Playfair Display",serif;font-weight:500;margin:14px 0}h1{font-size:clamp(3rem,12vw,6rem);line-height:1.08;text-shadow:0 0 35px #e9baff55}h2{font-size:clamp(2rem,8vw,3.3rem)}
+p{color:var(--muted);line-height:1.75;max-width:540px;font-size:1.02rem}
+.btn{border:1px solid #ffe2a0a0;color:#fff8e9;background:linear-gradient(110deg,#5b2b77,#34245f);padding:14px 23px;border-radius:999px;cursor:pointer;box-shadow:0 8px 30px #05051680,0 0 24px #c18bff30;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 35px #c18bff45}
+.music{position:fixed;right:12px;top:12px;z-index:20;background:#1b1737dd;border:1px solid #d7b5ff80;color:#fff;border-radius:40px;padding:9px 13px;font-size:.76rem;backdrop-filter:blur(12px)}
+.hero-heart{font-size:clamp(7rem,32vw,12rem);line-height:1;color:var(--pink);filter:drop-shadow(0 0 22px #ff68b7);animation:heartbeat 2s infinite;margin:20px 0}
+@keyframes heartbeat{0%,100%{transform:scale(1)}12%{transform:scale(1.09)}24%{transform:scale(1)}38%{transform:scale(1.05)}}
+#intro{display:none}#intro.show{display:flex}
+.journey-art{width:min(94vw,460px);height:440px;position:relative;margin:18px auto 10px;overflow:hidden}
+.journey-art svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 14px #e6bd7850)}
+.roadline{fill:none;stroke:#70449b;stroke-width:76;stroke-linecap:round}.roadedge{fill:none;stroke:#f4cf83;stroke-width:2.5;stroke-dasharray:7 10}.roadcenter{fill:none;stroke:#ffe2a0;stroke-width:2;stroke-dasharray:8 12;opacity:.85}
+.road-label{position:absolute;left:50%;transform:translateX(-50%);background:#25143f;border:1px solid #f2d18c;border-radius:30px;padding:7px 18px;color:var(--gold);font-size:.85rem;box-shadow:0 0 20px #eac77b30}
+.road-label.top{top:0}.road-label.bottom{bottom:0}
+.people{position:absolute;top:48%;left:50%;transform:translate(-50%,-50%);display:flex;gap:12px}
+.people span{padding:8px 17px;border-radius:25px;color:#27102f;font-weight:600;background:linear-gradient(135deg,#ff91bd,#ffd0df);box-shadow:0 0 20px #ff8db977}
+.people span+span{background:linear-gradient(135deg,#ffe3a0,#eebd69)}
+
+.reel-journey{height:520px;max-width:460px}
+.reel-journey svg{overflow:visible}
+.road-draw{animation:drawJourney 3.2s cubic-bezier(.4,0,.2,1) .35s forwards}
+.road-edge-draw{animation:drawJourney 3.2s cubic-bezier(.4,0,.2,1) .35s forwards}
+.road-center{stroke-dasharray:8 12;animation:centerFlow 1.1s linear infinite}
+@keyframes drawJourney{to{stroke-dashoffset:0}}
+@keyframes centerFlow{to{stroke-dashoffset:-40}}
+.traveller{filter:drop-shadow(0 0 8px #ffcf86);opacity:0;animation:travellerAppear .45s ease 1.1s forwards}
+.traveller-you{animation-delay:1.35s}
+@keyframes travellerAppear{to{opacity:1}}
+@media(max-width:390px){.reel-journey{height:490px}.reel-journey svg{height:100%}}
+
+.gallery{display:flex;gap:17px;overflow-x:auto;scroll-snap-type:x mandatory;padding:16px 8px 24px;width:min(100%,780px);scrollbar-color:#a77bc4 transparent}
+.memory{flex:0 0 min(72vw,280px);background:#fff5e5;color:#493050;padding:10px 10px 16px;box-shadow:0 14px 32px #0008;scroll-snap-align:center;transform:rotate(-1deg)}
+.memory:nth-child(even){transform:rotate(1.4deg)}.memory img{display:block;width:100%;height:310px;object-fit:cover;background:linear-gradient(135deg,#ded0e6,#b9a2c9)}.memory small{display:block;padding-top:12px;font:italic 1rem "Playfair Display",serif}
+.hint{font-size:.78rem;color:#c9b5dc}
+.envelope{position:relative;width:min(82vw,370px);height:230px;margin:35px auto 20px;cursor:pointer;filter:drop-shadow(0 18px 26px #0008);outline:none}
+.env-back{position:absolute;inset:0;background:linear-gradient(135deg,#7549a0,#3c1e61);border:1px solid #d4aaff;border-radius:12px}
+.env-paper{position:absolute;left:7%;right:7%;bottom:7%;height:82%;background:linear-gradient(145deg,#fff3d8,#f8dfbd);border-radius:7px;z-index:1;transition:transform .7s ease;display:flex;align-items:center;justify-content:center;color:#744b80;font-family:"Playfair Display",serif;font-size:1.1rem}
+.env-front{position:absolute;inset:0;z-index:3;border-radius:12px;overflow:hidden}
+.env-front svg{width:100%;height:100%;display:block}
+.env-flap{position:absolute;z-index:4;top:0;left:0;width:100%;height:58%;transform-origin:top;transition:transform .7s;filter:drop-shadow(0 4px 4px #16092155)}
+.env-flap:before{content:"";position:absolute;left:0;top:0;width:0;height:0;border-left: min(41vw,185px) solid transparent;border-right:min(41vw,185px) solid transparent;border-top:132px solid #a77acb}
+.seal{position:absolute;z-index:5;left:50%;top:52%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:linear-gradient(145deg,#ff9bc1,#ed5f9c);display:grid;place-items:center;font-size:1.4rem;box-shadow:0 0 24px #ff7bb9}
+.envelope.open .env-flap{transform:rotateX(180deg)}.envelope.open .env-paper{transform:translateY(-95px)}
+.letter{display:none;max-width:590px;background:#fff4df;color:#4b3152;padding:28px 25px;margin:10px auto;border-radius:8px;text-align:left;box-shadow:0 15px 40px #0008;font-family:"Playfair Display",serif;line-height:1.9}
+.letter.show{display:block;animation:appear .6s ease}@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}.letter p{color:#4b3152;font-family:inherit}
+.final-heart{font-size:clamp(7rem,32vw,12rem);color:#ff83b4;filter:drop-shadow(0 0 25px #ff5ea7);animation:heartbeat 1.8s infinite}
+.heart-fireworks-wrap{position:relative;width:min(92vw,460px);height:min(92vw,460px);max-height:460px;margin:5px auto 12px;display:grid;place-items:center}
+#heartFireworks{position:absolute;inset:0;width:100%;height:100%;display:block}
+.firework-caption{position:relative;z-index:1;font-family:"Great Vibes",cursive;font-size:clamp(2rem,8vw,3rem);color:#ffe6a6;text-shadow:0 0 15px #ff80b4;pointer-events:none;opacity:.92}
+@media(prefers-reduced-motion:reduce){.hero-heart{animation:none}.heart-fireworks-wrap{opacity:.9}}
+footer{text-align:center;padding:24px;color:#a99bbd;font-size:.76rem}
+@media(min-width:700px){.screen{padding-top:90px}.memory{flex-basis:270px}}
+</style></head>
+<body>
+<button class="music" id="musicBtn">♫ Music: off</button><audio id="music" loop><source src="images/background-music.mp3" type="audio/mpeg"></audio>
+<section class="screen" id="opening"><div class="kicker">EK CHHOTI SI SURPRISE · A LITTLE SURPRISE</div><div class="hero-heart">♥</div><h1 class="script">Just for you…</h1><p>Ek chhoti si duniya, sirf tumhare liye. ✨</p><button class="btn" id="startBtn">Open your surprise ♡</button></section>
+<section class="screen" id="intro"><div class="kicker">NAYA SAAL · NEW BEGINNINGS</div><h1 class="script">Happy New Year<br>2027!</h1><p>Nayi umeedein, naye sapne… aur har khushi tumhare naam. May this year be as lovely as your heart.</p><button class="btn" onclick="go('journey')">Chalo, shuru karein ↓</button></section>
+<section class="screen" id="journey"><div class="script" style="font-size:2.7rem">Our little journey…</div><p>Har raasta khoobsurat lagta hai, jab safar mein tum ho. ♡</p>
+<div class="journey-art reel-journey">
+  <div class="road-label top">2027 ✨</div>
+  <svg viewBox="0 0 420 500" role="img" aria-label="A glowing winding road with two travellers">
+    <defs>
+      <filter id="roadGlow" x="-60%" y="-30%" width="220%" height="160%">
+        <feGaussianBlur stdDeviation="12" result="blur"/>
+        <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+      <linearGradient id="roadFill" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8b52b9"/><stop offset="1" stop-color="#63318e"/>
+      </linearGradient>
+      <radialGradient id="gateGlow"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".5"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient>
+    </defs>
+    <ellipse cx="210" cy="65" rx="105" ry="92" fill="url(#gateGlow)"/>
+    <path d="M145 95 V52 Q145 8 210 8 Q275 8 275 52 V95" fill="none" stroke="#ffe09a" stroke-width="4" stroke-linecap="round" filter="url(#roadGlow)"/>
+    <path d="M145 95 V52 Q145 8 210 8 Q275 8 275 52 V95" fill="none" stroke="#ffe7a8" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="210" y="0" text-anchor="middle" fill="#ffe2a0" font-size="13" letter-spacing="2">OUR YEAR</text>
+    <path id="journeyPath" d="M210 96 C210 150 210 160 250 195 C300 240 305 270 255 300 C205 330 115 355 130 405 C140 445 190 455 210 485" fill="none" stroke="url(#roadFill)" stroke-width="76" stroke-linecap="round" stroke-linejoin="round" filter="url(#roadGlow)" pathLength="1000" stroke-dasharray="1000" stroke-dashoffset="1000" class="road-draw"/>
+    <path d="M210 96 C210 150 210 160 250 195 C300 240 305 270 255 300 C205 330 115 355 130 405 C140 445 190 455 210 485" fill="none" stroke="#f4cf83" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1000" stroke-dashoffset="1000" pathLength="1000" class="road-edge-draw"/>
+    <path d="M210 96 C210 150 210 160 250 195 C300 240 305 270 255 300 C205 330 115 355 130 405 C140 445 190 455 210 485" fill="none" stroke="#ffe2a0" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 12" pathLength="1000" class="road-center"/>
+    <g class="traveller traveller-me">
+      <rect x="-37" y="-16" width="74" height="32" rx="16" fill="#ff91bd" stroke="#ffe4ee" stroke-width="1"/>
+      <text x="0" y="5" text-anchor="middle" fill="#35152e" font-size="13" font-weight="700">ME ✦</text>
+      <animateMotion dur="8s" begin="0s" repeatCount="indefinite" rotate="0"><mpath href="#journeyPath"/></animateMotion>
+    </g>
+    <g class="traveller traveller-you">
+      <rect x="-39" y="-16" width="78" height="32" rx="16" fill="#ffe19a" stroke="#fff1c8" stroke-width="1"/>
+      <text x="0" y="5" text-anchor="middle" fill="#38213a" font-size="13" font-weight="700">YOU ♡</text>
+      <animateMotion dur="8s" begin="0.25s" repeatCount="indefinite" rotate="0"><mpath href="#journeyPath"/></animateMotion>
+    </g>
+  </svg>
+  <div class="road-label bottom">To more memories ♡</div>
+</div>
+<button class="btn" onclick="go('memories')">Our memories ↓</button></section>
+<section class="screen" id="memories"><div class="script" style="font-size:2.7rem">Yaadein… our memories</div><p>Chhote-chhote pal, jo dil ke bahut kareeb hain. <span class="hint">Swipe to see each one →</span></p>
+<div class="gallery">
+<div class="memory"><img src="images/memory1.jpg" alt="Memory 1"><small>Little moments, big smiles ♡</small></div>
+<div class="memory"><img src="images/memory2.jpg" alt="Memory 2"><small>Yeh pal yaad rahenge</small></div>
+<div class="memory"><img src="images/memory3.jpg" alt="Memory 3"><small>My favourite kind of day</small></div>
+<div class="memory"><img src="images/memory4.jpg" alt="Memory 4"><small>Bas tum aur main</small></div>
+<div class="memory"><img src="images/memory5.jpg" alt="Memory 5"><small>A moment worth keeping</small></div>
+<div class="memory"><img src="images/memory6.jpg" alt="Memory 6"><small>To many more… ✨</small></div>
+</div><button class="btn" onclick="go('letterSection')">Ek baat kehni thi… ↓</button></section>
+<section class="screen" id="letterSection"><div class="script" style="font-size:2.8rem">A letter, from my heart</div><p>Heart seal par tap karo… khat tumhara intezaar kar raha hai. ♡</p>
+<div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open your letter"><div class="env-back"></div><div class="env-paper">A little note for you…</div><div class="env-front"><svg viewBox="0 0 370 230" preserveAspectRatio="none"><path d="M0 0 L185 125 L370 0 L370 230 L0 230Z" fill="#542a79"/><path d="M0 230 L150 110 L185 140 L220 110 L370 230Z" fill="#70449a"/><path d="M0 0 L185 125 L370 0" fill="none" stroke="#c99be9" stroke-width="2"/></svg></div><div class="env-flap"></div><div class="seal">♥</div></div>
+<article class="letter" id="letter"><h2 style="font-size:1.9rem;color:#80548d">Meri favourite insaan,</h2>
+<p>Thank you for every laugh, every little conversation, and every moment that made ordinary days feel special. Shayad main har baar keh nahi paata, but you make my world a little brighter just by being in it.</p>
+<p>I hope 2027 tumhare liye dher saari khushiyan, success, sukoon aur beautiful surprises lekar aaye. May you keep growing, smiling, and achieving everything you dream of.</p>
+<p>Jo bhi ho, I’ll always be cheering for you. Thank you for being you. ❤️</p>
+<p style="text-align:right;font-style:italic">Hamesha tumhara, ♡</p></article>
+<button class="btn" id="finalBtn" style="display:none" onclick="go('finale')">One last surprise ✨</button></section>
+<section class="screen" id="finale"><div class="kicker">BAS TUM AUR MAIN · HERE'S TO US</div><div class="heart-fireworks-wrap"><canvas id="heartFireworks" aria-label="An animated heart made of glowing fireworks"></canvas><div class="firework-caption">♡</div></div><h2 class="script" style="font-size:clamp(3rem,12vw,5rem)">Happy New Year, meri jaan!</h2><p>May this year be gentle with you, generous with happiness, and full of reasons to smile. Naya saal mubarak. ❤️</p><div class="script" style="font-size:2rem">More memories. More laughter. More us.</div><button class="btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">Replay our little surprise ↻</button></section>
+<footer>Made with love · Dil se, sirf tumhare liye ♡</footer>
+<script>
+function go(id){document.getElementById(id).scrollIntoView({behavior:"smooth"})}
+document.getElementById("startBtn").addEventListener("click",()=>{document.getElementById("intro").classList.add("show");go("intro")});
+const env=document.getElementById("envelope");function openLetter(){if(env.classList.contains("open"))return;env.classList.add("open");setTimeout(()=>{document.getElementById("letter").classList.add("show");document.getElementById("finalBtn").style.display="inline-block"},500)}
+env.addEventListener("click",openLetter);env.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openLetter()}});
+const music=document.getElementById("music"),musicBtn=document.getElementById("musicBtn");musicBtn.addEventListener("click",async()=>{if(music.paused){try{await music.play();musicBtn.textContent="♫ Music: on"}catch(e){musicBtn.textContent="Add your MP3 first"}}else{music.pause();musicBtn.textContent="♫ Music: off"}});
+// Firework heart: glowing particles gather into a heart, then sparkle and burst.
+(function(){
+ const canvas=document.getElementById("heartFireworks");
+ if(!canvas) return;
+ const ctx=canvas.getContext("2d");
+ let w=0,h=0,dpr=1,particles=[],lastBurst=0,raf=0;
+ const reduce=window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ function resize(){
+   const r=canvas.getBoundingClientRect(); dpr=Math.min(window.devicePixelRatio||1,2);
+   w=Math.max(1,r.width);h=Math.max(1,r.height);
+   canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);
+   ctx.setTransform(dpr,0,0,dpr,0,0);
+   particles=[];
+   const scale=Math.min(w,h)*0.017;
+   for(let i=0;i<260;i++){
+     const t=Math.PI*2*i/260;
+     const x=16*Math.pow(Math.sin(t),3);
+     const y=-(13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t));
+     particles.push({x:w/2+x*scale,y:h/2+y*scale,phase:Math.random()*6.28,
+       size:1+Math.random()*2.1,twinkle:.5+Math.random()*.9,
+       hue:Math.random()>.25?Math.random()*18+330:Math.random()*35+38});
+   }
+ }
+ function burst(){
+   const cx=w*(.18+Math.random()*.64),cy=h*(.12+Math.random()*.55);
+   const hue=Math.random()>.35?Math.random()*24+330:Math.random()*35+38;
+   for(let i=0;i<34;i++){
+     const a=Math.PI*2*i/34, speed=0.5+Math.random()*2.1;
+     particles.push({x:cx,y:cy,vx:Math.cos(a)*speed,vy:Math.sin(a)*speed,
+       life:1,decay:.008+Math.random()*.012,size:1+Math.random()*2.2,hue,burst:true});
+   }
+ }
+ function draw(time){
+   ctx.clearRect(0,0,w,h);
+   // soft ambient glow
+   const glow=ctx.createRadialGradient(w/2,h/2,5,w/2,h/2,Math.min(w,h)*.48);
+   glow.addColorStop(0,"rgba(255,105,177,.11)");glow.addColorStop(1,"rgba(255,105,177,0)");
+   ctx.fillStyle=glow;ctx.fillRect(0,0,w,h);
+   for(const p of particles){
+     if(p.burst){
+       p.x+=p.vx;p.y+=p.vy;p.vx*=.985;p.vy=p.vy*.985+.006;p.life-=p.decay;
+       if(p.life<=0)continue;
+       ctx.globalAlpha=Math.max(0,p.life);
+     }else{
+       ctx.globalAlpha=.5+.5*Math.sin(time*.002*p.twinkle+p.phase);
+     }
+     ctx.fillStyle=`hsl(${p.hue} 100% 78%)`;
+     ctx.shadowColor=`hsl(${p.hue} 100% 70%)`;ctx.shadowBlur=p.burst?10:12;
+     ctx.beginPath();ctx.arc(p.x,p.y,p.size,0,Math.PI*2);ctx.fill();
+   }
+   ctx.shadowBlur=0;ctx.globalAlpha=1;
+   particles=particles.filter(p=>!p.burst||p.life>0);
+   if(time-lastBurst>(reduce?4200:1250)){burst();lastBurst=time}
+   if(!reduce)raf=requestAnimationFrame(draw);
+ }
+ resize();window.addEventListener("resize",resize,{passive:true});
+ if(reduce){draw(0)}else{raf=requestAnimationFrame(draw)}
+})();
+
+</script></body></html>
